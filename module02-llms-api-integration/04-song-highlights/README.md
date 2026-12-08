@@ -76,14 +76,14 @@ Depois de `savePreferences`: sumariza se necessário; senão termina. `summarize
 
 ### Estado (`src/graph/graph.ts`)
 
-| Campo | Função |
-| --- | --- |
-| `messages` | Histórico da thread (reducer de mensagens LangGraph) |
-| `userContext` | Texto de preferências já conhecidas, injetado no system prompt |
-| `extractedPreferences` | Preferências extraídas na última resposta do LLM |
-| `needsSummarization` | `true` quando `messages.length >= maxMessagesToSummary` (hoje `2` em `src/config.ts`) |
-| `conversationSummary` | Último resumo estruturado |
-| `userId` | Identificador do usuário (também vem de `runtime.context.userId`) |
+| Campo                  | Função                                                                                |
+| ---------------------- | ------------------------------------------------------------------------------------- |
+| `messages`             | Histórico da thread (reducer de mensagens LangGraph)                                  |
+| `userContext`          | Texto de preferências já conhecidas, injetado no system prompt                        |
+| `extractedPreferences` | Preferências extraídas na última resposta do LLM                                      |
+| `needsSummarization`   | `true` quando `messages.length >= maxMessagesToSummary` (hoje `2` em `src/config.ts`) |
+| `conversationSummary`  | Último resumo estruturado                                                             |
+| `userId`               | Identificador do usuário (também vem de `runtime.context.userId`)                     |
 
 ### Nós
 
@@ -162,15 +162,15 @@ npm run test:dev
 
 ## Scripts
 
-| Script | Comando |
-| --- | --- |
-| `docker:up` | Sobe o Postgres |
-| `docker:down` | Para o Postgres |
-| `docker:logs` | Logs do container |
-| `chat:erickwendel` / `chat:ana` | CLI com `--user` |
-| `test` / `test:dev` | Testes e2e |
-| `langgraph:serve` | LangGraph CLI (`dev`) |
+| Script                          | Comando               |
+| ------------------------------- | --------------------- |
+| `docker:up`                     | Sobe o Postgres       |
+| `docker:down`                   | Para o Postgres       |
+| `docker:logs`                   | Logs do container     |
+| `chat:erickwendel` / `chat:ana` | CLI com `--user`      |
+| `test` / `test:dev`             | Testes e2e            |
+| `langgraph:serve`               | LangGraph CLI (`dev`) |
 
-## Licença
+Licença
 
 MIT
